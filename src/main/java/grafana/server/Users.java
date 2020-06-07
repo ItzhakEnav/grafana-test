@@ -18,8 +18,8 @@ public class Users extends CommonOperations {
     private static final String BASE_USERS_PATH = "/api/users";
 
     @Step("Get all users")
-    public static Response getAllUsers() {
-
+    public static Response getAllUsers(){
+        // hello git
     }
 
     @Step("Get user by id")
