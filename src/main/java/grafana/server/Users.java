@@ -20,8 +20,7 @@ public class Users extends CommonOperations {
     @Step("Get all users")
     public static Response itgetAllUsers(){
         // hello git
-        // wwwwww
-        // xgsc fgfsag
+        // aaa
     }
 
     @Step("Get user by id")
