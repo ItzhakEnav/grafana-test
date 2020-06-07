@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="ca0ab0ca-dd25-4bfe-a0a2-65ceccd144eb" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="importAutomatically" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectId" id="1cMFdwULZrQNIw9TpNr7JjkQxPH" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+  </component>
+  <component name="RecentsManager">
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager" selected="TestNG.ExampleTest.testExample">
+    <configuration name="ApiTemp.test01" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="grafana" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sanitytest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sanitytest" />
+      <option name="MAIN_CLASS_NAME" value="sanitytest.ApiTemp" />
+      <option name="METHOD_NAME" value="test01" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ExampleTest.testExample" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="grafana" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sanitytest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sanitytest" />
+      <option name="MAIN_CLASS_NAME" value="sanitytest.ExampleTest" />
+      <option name="METHOD_NAME" value="testExample" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ExampleTest.testVerifyAvatar" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="grafana" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sanitytest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sanitytest" />
+      <option name="MAIN_CLASS_NAME" value="sanitytest.ExampleTest" />
+      <option name="METHOD_NAME" value="testVerifyAvatar" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="GrafanaApiTest.getApiTest" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="grafana" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="sanitytest.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="sanitytest" />
+      <option name="MAIN_CLASS_NAME" value="sanitytest.GrafanaApiTest" />
+      <option name="METHOD_NAME" value="getApiTest" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="VisualTesting.createScreenShot" type="TestNG" temporary="true" nameIsGenerated="true">
+      <module name="grafana" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="helpers.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="helpers" />
+      <option name="MAIN_CLASS_NAME" value="helpers.VisualTesting" />
+      <option name="METHOD_NAME" value="createScreenShot" />
+      <option name="TEST_OBJECT" value="METHOD" />
+      <properties />
+      <listeners />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="TestNG.ExampleTest.testExample" />
+        <item itemvalue="TestNG.GrafanaApiTest.getApiTest" />
+        <item itemvalue="TestNG.ApiTemp.test01" />
+        <item itemvalue="TestNG.ExampleTest.testVerifyAvatar" />
+        <item itemvalue="TestNG.VisualTesting.createScreenShot" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" BundledDictionaries="0" RuntimeDictionaries="0" Folders="7" Folder0="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages" Folder1="$PROJECT_DIR$/src/main/java/pageobjects/grafana/menus" Folder2="$PROJECT_DIR$/src/test/java" Folder3="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages" Folder4="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/admin" Folder5="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/explore" Folder6="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/search" CustomDictionaries="7" CustomDictionary0="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/LoginPage.java" CustomDictionary1="$PROJECT_DIR$/src/main/java/pageobjects/grafana/menus/LeftMenuPage.java" CustomDictionary2="$PROJECT_DIR$/src/test/java/helpers" CustomDictionary3="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/GrafanaPicturesPage.java" CustomDictionary4="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/admin/PreferencesPage.java" CustomDictionary5="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/explore/ExplorePage.java" CustomDictionary6="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/search/SearchPage.java" Dictionaries="0" CorrectionsLimit="5" DefaultDictionary="project-level" UseSingleDictionary="true" />
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="ca0ab0ca-dd25-4bfe-a0a2-65ceccd144eb" name="Default Changelist" comment="" />
+      <created>1590330648350</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1590330648350</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="698" y="213" width="609" height="397" key="#com.intellij.fileTypes.FileTypeChooser" timestamp="1590337139131">
+      <screen x="70" y="27" width="1296" height="741" />
+    </state>
+    <state x="698" y="213" width="609" height="397" key="#com.intellij.fileTypes.FileTypeChooser/70.27.1296.741@70.27.1296.741" timestamp="1590337139131" />
+    <state x="1974" y="312" width="374" height="582" key="#com.intellij.ide.util.MemberChooser" timestamp="1591273997633">
+      <screen x="70" y="27" width="2896" height="1173" />
+    </state>
+    <state x="1974" y="312" width="374" height="582" key="#com.intellij.ide.util.MemberChooser/70.27.2896.1173@70.27.2896.1173" timestamp="1591273997633" />
+    <state x="320" y="325" width="785" height="152" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog" timestamp="1590606474231">
+      <screen x="70" y="27" width="1296" height="741" />
+    </state>
+    <state x="320" y="325" width="785" height="152" key="#com.intellij.refactoring.move.MoveHandler.SelectRefactoringDialog/70.27.1296.741@70.27.1296.741" timestamp="1590606474231" />
+    <state x="471" y="279" width="494" height="244" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.packages" timestamp="1590606480045">
+      <screen x="70" y="27" width="1296" height="741" />
+    </state>
+    <state x="471" y="279" width="494" height="244" key="#com.intellij.refactoring.move.moveClassesOrPackages.MoveClassesOrPackagesDialog.packages/70.27.1296.741@70.27.1296.741" timestamp="1590606480045" />
+    <state x="501" y="155" width="424" height="491" key="FileChooserDialogImpl" timestamp="1591110383156">
+      <screen x="70" y="27" width="1296" height="741" />
+    </state>
+    <state x="501" y="155" width="424" height="491" key="FileChooserDialogImpl/70.27.1296.741@70.27.1296.741" timestamp="1591110383156" />
+    <state width="1554" height="562" key="GridCell.Tab.0.bottom" timestamp="1591275841992">
+      <screen x="70" y="27" width="2896" height="1173" />
+    </state>
+    <state width="1250" height="289" key="GridCell.Tab.0.bottom/70.27.1296.741@70.27.1296.741" timestamp="1591213217676" />
+    <state width="1554" height="562" key="GridCell.Tab.0.bottom/70.27.2896.1173@70.27.2896.1173" timestamp="1591275841992" />
+    <state width="1554" height="562" key="GridCell.Tab.0.center" timestamp="1591275841989">
+      <screen x="70" y="27" width="2896" height="1173" />
+    </state>
+    <state width="1250" height="289" key="GridCell.Tab.0.center/70.27.1296.741@70.27.1296.741" timestamp="1591213217673" />
+    <state width="1554" height="562" key="GridCell.Tab.0.center/70.27.2896.1173@70.27.2896.1173" timestamp="1591275841989" />
+    <state width="1554" height="562" key="GridCell.Tab.0.left" timestamp="1591275841987">
+      <screen x="70" y="27" width="2896" height="1173" />
+    </state>
+    <state width="1250" height="289" key="GridCell.Tab.0.left/70.27.1296.741@70.27.1296.741" timestamp="1591213217671" />
+    <state width="1554" height="562" key="GridCell.Tab.0.left/70.27.2896.1173@70.27.2896.1173" timestamp="1591275841987" />
+    <state width="1554" height="562" key="GridCell.Tab.0.right" timestamp="1591275841990">
+      <screen x="70" y="27" width="2896" height="1173" />
+    </state>
+    <state width="1250" height="289" key="GridCell.Tab.0.right/70.27.1296.741@70.27.1296.741" timestamp="1591213217674" />
+    <state width="1554" height="562" key="GridCell.Tab.0.right/70.27.2896.1173@70.27.2896.1173" timestamp="1591275841990" />
+    <state x="70" y="101" width="1296" height="599" key="new project wizard" timestamp="1591260640669">
+      <screen x="70" y="27" width="2896" height="1173" />
+    </state>
+    <state x="70" y="101" width="1296" height="599" key="new project wizard/70.27.2896.1173@70.27.2896.1173" timestamp="1591260640669" />
+  </component>
+</project>

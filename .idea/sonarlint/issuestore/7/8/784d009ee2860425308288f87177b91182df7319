@@ -1,0 +1,65 @@
+
+^
+java:S1075"ARefactor your code to get this URI from a customizable parameter.(êôÚ8‰ÌÏ©¨.
+£
+java:S1186K"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(ß˜›ñüÿÿÿÿ8¦çü¨¨.
+£
+java:S11862"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(À Œâüÿÿÿÿ8íß¾¨¨.
+
+java:S1186A"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(÷Æ£®8æÖï¨¨.
+c
+java:S1075"ARefactor your code to get this URI from a customizable parameter.(ÊîüÑøÿÿÿÿ8Ç Ä©¨.
+j	java:S100U"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(ÆÉµ 8½úŸ©¨.
+
+java:S1186<"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(Š‚¡œ8¼üâ¨¨.
+K
+java:S1068")Remove this unused "SLASH" private field.(ßç ôúÿÿÿÿ8öÂ©¨.
+F
+java:S1068")Remove this unused "USING" private field.(´Å’®8ÿİ©¨.
+£
+java:S11867"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(äª´ğÿÿÿÿÿ8ØšÄ¨¨.
+N
+java:S1068",Remove this unused "PASSWORD" private field.(×ó‘Äıÿÿÿÿ8¨òØ©¨.
+
+java:S1186Z"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(Âª€ò8½úŸ©¨.
+
+java:S1186$"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(¿Ç•†8ÃĞ±¨¨.
+G
+java:S1068"*Remove this unused "SEARCH" private field.(®ã¸ª8¼áÇ©¨.
+Q
+java:S1068"/Remove this unused "AUTH_TOKENS" private field.(ßÙ™üÿÿÿÿ8½Øè©¨.
+P
+java:S1068"3Remove this unused "STARS_DASHBOARD" private field.(ÿ†œŠ8Å§ä©¨.
+L
+java:S1068"/Remove this unused "LOOKUP_PATH" private field.(êôÚ8‰ÌÏ©¨.
+U
+java:S1068"3Remove this unused "BASE_USERS_PATH" private field.(ÊîüÑøÿÿÿÿ8‰İ·©¨.
+J
+java:S1068	"(Remove this unused "ORGS" private field.( ş®Ÿûÿÿÿÿ8€áÒ©¨.
+j	java:S100<"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Š‚¡œ8¼üâ¨¨.
+
+java:S1186F"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(Èãt8¹Ö÷¨¨.
+j	java:S100A"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(÷Æ£®8æÖï¨¨.
+
+java:S1186_"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(„‡Ã˜8ø”§©¨.
+
+java:S1186U"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(ÆÉµ 8ñÄ™©¨.
+
+java:S1186-"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(Æ´Ê¢8½ø·¨¨.
+i	java:S100F"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Èãt8¹Ö÷¨¨.
+R
+java:S1068"5Remove this unused "REVOKE_AUTH_TOKEN" private field.(„òŠ‹8Ê¦î©¨.
+£
+java:S1186"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(Ö’›¸şÿÿÿÿ8úÖ¤¨¨.
+£
+java:S1186"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(òê™Âüÿÿÿÿ8¹Ëö§¨.
+£
+java:S1186P"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(ä©Ìüÿÿÿÿ8¹€Š©¨.
+
+java:S1186"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(íÀû8ğ¶ş§¨.
+
+java:S1186d"€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(à®8Ã¼²©¨.
+F
+java:S1068
+")Remove this unused "TEAMS" private field.(ÿ¢²8Ø½Õ©¨.
+j	java:S100Z"NRename this method name to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(Âª€ò8½úŸ©¨.

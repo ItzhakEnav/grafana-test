@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<environment>
+    <!-- Platform -->
+    <PlatformName>api</PlatformName>
+
+    <!-- Credentials -->
+    <UserName>admin</UserName>
+    <Password>admin</Password>
+
+    <!-- Web -->
+    <BrowserName>chrome</BrowserName>
+    <URL>http://localhost:3000</URL>
+    <GrafanaVersion>0.0.1</GrafanaVersion>
+    <ImageRepository>./image-repository/</ImageRepository>
+
+    <!-- API -->
+    <URL_API>http://localhost:3000</URL_API>
+</environment>

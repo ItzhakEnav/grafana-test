@@ -1,0 +1,7 @@
+
+:
+java:S2386 "Make this member "protected".(¹ÉşŒ8ÎÛÑ¥.
+W
+java:S1118":Add a private constructor to hide the implicit public one.(¯å¥é8÷¿ÖÑ¥.
+˜
+java:S1845"vRename field "wait" to prevent any misunderstanding/clash with method "wait" defined in superclass "java.lang.Object".(ƒÍ×¨úÿÿÿÿ8õ­’º¤.

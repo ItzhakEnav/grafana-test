@@ -1,0 +1,14 @@
+
+£
+java:S1186."€Add a nested comment explaining why this method is empty, throw an UnsupportedOperationException or complete the implementation.(ÛÙã¶üÿÿÿÿ8¶…‡ç¤.
+r	java:S116"QRename this field "MOBILE" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(À–¸ÿÿÿÿÿ8¶…‡ç¤.
+C
+java:S1170"!Make this final field static too.(À–¸ÿÿÿÿÿ8¶…‡ç¤.
+i	java:S116"NRename this field "WEB" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(×½±[8°‹ÿº¤.
+o	java:S116"NRename this field "API" to match the regular expression '^[a-z][a-zA-Z0-9]*$'.(êÈ¸ùÿÿÿÿ8‚µıº¤.
+C
+java:S1170"!Make this final field static too.(êÈ¸ùÿÿÿÿ8ÿ“üº¤.
+=
+java:S1170"!Make this final field static too.(×½±[8äÎúº¤.
+c
+java:S2259 "AA "NullPointerException" could be thrown; "doc" is nullable here.(«ª€Ìÿÿÿÿÿ8¶…‡ç¤.
