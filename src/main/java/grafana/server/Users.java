@@ -1,5 +1,6 @@
 package grafana.server;
 
+import extensions.APIActions;
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
 import utilities.CommonOperations;
@@ -18,14 +19,14 @@ public class Users extends CommonOperations {
     private static final String BASE_USERS_PATH = "/api/users";
 
     @Step("Get all users")
-    public static Response itgetAllUsers(){
-        // hello git
-        // aaa
+    public static Response BASE_USERS_PATH() {
+        return APIActions.get(BASE_USERS_PATH);
+
     }
 
     @Step("Get user by id")
     public static Response getUserByID(String userId) {
-
+        return APIActions.get(BASE_USERS_PATH + SLASH + userId);
     }
 
     @Step("Get user by name or email")
