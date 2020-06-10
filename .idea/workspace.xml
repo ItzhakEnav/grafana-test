@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="ca0ab0ca-dd25-4bfe-a0a2-65ceccd144eb" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/grafana/server/Users.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/grafana/server/Users.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -163,7 +164,12 @@
       <option name="presentableId" value="Default" />
       <updated>1590330648350</updated>
       <workItem from="1591557071668" duration="1958000" />
-      <workItem from="1591559076033" duration="1443000" />
+      <workItem from="1591559076033" duration="1887000" />
+      <workItem from="1591561059318" duration="1123000" />
+      <workItem from="1591613351686" duration="599000" />
+      <workItem from="1591692522266" duration="1786000" />
+      <workItem from="1591694338380" duration="1057000" />
+      <workItem from="1591702690182" duration="769000" />
     </task>
     <servers />
   </component>
