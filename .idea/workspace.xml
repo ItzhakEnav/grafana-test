@@ -2,8 +2,8 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="ca0ab0ca-dd25-4bfe-a0a2-65ceccd144eb" name="Default Changelist" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/grafana/server/Users.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/grafana/server/Users.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -152,7 +152,7 @@
       </list>
     </recent_temporary>
   </component>
-  <component name="SpellCheckerSettings" BundledDictionaries="0" RuntimeDictionaries="0" Folders="7" Folder0="C:\Automation\grafana-test\src\main\java\pageobjects\grafana\pages" Folder1="C:\Automation\grafana-test\src\main\java\pageobjects\grafana\menus" Folder2="C:\Automation\grafana-test\src\test\java" Folder3="C:\Automation\grafana-test\src\main\java\pageobjects\grafana\pages" Folder4="C:\Automation\grafana-test\src\main\java\pageobjects\grafana\pages\admin" Folder5="C:\Automation\grafana-test\src\main\java\pageobjects\grafana\pages\explore" Folder6="C:\Automation\grafana-test\src\main\java\pageobjects\grafana\pages\search" CustomDictionaries="7" CustomDictionary0="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/LoginPage.java" CustomDictionary1="$PROJECT_DIR$/src/main/java/pageobjects/grafana/menus/LeftMenuPage.java" CustomDictionary2="$PROJECT_DIR$/src/test/java/helpers" CustomDictionary3="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/GrafanaPicturesPage.java" CustomDictionary4="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/admin/PreferencesPage.java" CustomDictionary5="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/explore/ExplorePage.java" CustomDictionary6="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/search/SearchPage.java" Dictionaries="0" CorrectionsLimit="5" DefaultDictionary="project-level" UseSingleDictionary="true" />
+  <component name="SpellCheckerSettings" BundledDictionaries="0" RuntimeDictionaries="0" Folders="7" Folder0="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages" Folder1="$PROJECT_DIR$/src/main/java/pageobjects/grafana/menus" Folder2="$PROJECT_DIR$/src/test/java" Folder3="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages" Folder4="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/admin" Folder5="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/explore" Folder6="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/search" CustomDictionaries="7" CustomDictionary0="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/LoginPage.java" CustomDictionary1="$PROJECT_DIR$/src/main/java/pageobjects/grafana/menus/LeftMenuPage.java" CustomDictionary2="$PROJECT_DIR$/src/test/java/helpers" CustomDictionary3="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/GrafanaPicturesPage.java" CustomDictionary4="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/admin/PreferencesPage.java" CustomDictionary5="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/explore/ExplorePage.java" CustomDictionary6="$PROJECT_DIR$/src/main/java/pageobjects/grafana/pages/search/SearchPage.java" Dictionaries="0" CorrectionsLimit="5" DefaultDictionary="project-level" UseSingleDictionary="true" />
   <component name="SvnConfiguration">
     <configuration />
   </component>
