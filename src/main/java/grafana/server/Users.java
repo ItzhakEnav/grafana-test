@@ -24,12 +24,14 @@ public class Users extends CommonOperations {
     }
 
     @Step("Get user by id")
-    public static Response getUserByID(String userId) {
+    public static Response getUserByID(String userId)
+    {
         return APIActions.get(BASE_USERS_PATH + SLASH + userId);
     }
 
     @Step("Get user by name or email")
     public static Response getUserByUserNameOrEmail(String userNameOrEmail) {
+        return APIActions.get(BASE_USERS_PATH + SLASH + userNameOrEmail);
 
     }
 
