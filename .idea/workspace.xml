@@ -4,6 +4,7 @@
     <list default="true" id="ca0ab0ca-dd25-4bfe-a0a2-65ceccd144eb" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/grafana/server/Users.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/grafana/server/Users.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/java/sanitytest/ExampleTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/java/sanitytest/ExampleTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -171,6 +172,15 @@
       <workItem from="1591694338380" duration="1057000" />
       <workItem from="1591702690182" duration="769000" />
       <workItem from="1591874639503" duration="815000" />
+      <workItem from="1591904560157" duration="1224000" />
+      <workItem from="1592082842281" duration="21000" />
+      <workItem from="1592083214974" duration="609000" />
+      <workItem from="1592385648129" duration="44000" />
+      <workItem from="1592468201391" duration="599000" />
+      <workItem from="1593331786705" duration="1227000" />
+      <workItem from="1593333634632" duration="1928000" />
+      <workItem from="1593339930071" duration="1982000" />
+      <workItem from="1593343457948" duration="43000" />
     </task>
     <servers />
   </component>

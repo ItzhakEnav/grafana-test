@@ -3,6 +3,7 @@ package grafana.server;
 import extensions.APIActions;
 import io.qameta.allure.Step;
 import io.restassured.response.Response;
+import org.json.simple.JSONObject;
 import utilities.CommonOperations;
 
 public class Users extends CommonOperations {
@@ -24,8 +25,7 @@ public class Users extends CommonOperations {
     }
 
     @Step("Get user by id")
-    public static Response getUserByID(String userId)
-    {
+    public static Response getUserByID(String userId) {
         return APIActions.get(BASE_USERS_PATH + SLASH + userId);
     }
 
@@ -41,7 +41,15 @@ public class Users extends CommonOperations {
                                       String email,
                                       String login,
                                       String theme) {
+        JSONObject UserParmters = new JSONObject();
 
+        UserParmters.put(userId, 6);
+        UserParmters.put(name, "abc");
+        UserParmters.put(email, "abc@gmail.com");
+        UserParmters.put(login, "acc");
+        UserParmters.put(theme, "acd");
+
+        return APIActions.put(UserParmters, BASE_USERS_PATH);
     }
 
     @Step("Get organizations for user")

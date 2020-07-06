@@ -16,6 +16,8 @@ public class ExampleTest extends CommonOperations {
         Response response = grafana.server.Users.getUserByUserNameOrEmail("admin");
         System.out.println(response.getStatusCode());
         System.out.println(response.getBody().asString());
+
+        workflows.APIFlows.updateTeam(2,"aaa"," aaa@gmail.com");
     }
 
     @Test(description = "Test: Verify Avatar")
